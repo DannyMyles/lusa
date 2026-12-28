@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: { default: "LuSa Cleaning Services – Cleaning, Fumigation & Pest Control in Nairobi", template: "%s | LuSa Cleaning Services" },
   description: site.description,
   applicationName: site.name,
+  icons: { icon: "/images/brand/lusa-icon.svg" },
   openGraph: { type: "website", siteName: site.name, locale: "en_KE", images: [{ url: "/images/photos/cleaner-wiping-table.jpg", width: 1600, height: 2400 }] },
 }
 
